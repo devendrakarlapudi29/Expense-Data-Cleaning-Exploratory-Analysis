@@ -1,0 +1,14 @@
+transaction_id,date,category,description,amount,is_imputed
+TXN-1001,2026-10-02,Supplies,Poster boards and markers,450.0,False
+TXN-1002,2026-10-04,Supplies,Printer paper reams,150.0,False
+TXN-1003,2026-10-05,Events,Club orientation snacks,1200.0,False
+TXN-1004,2026-10-07,Travel,Bus fare for inter-college fest,800.0,False
+TXN-1005,2026-10-09,Events,Microphone battery pack,350.0,False
+TXN-1006,2026-10-11,Supplies,Badge lanyards for members,600.0,False
+TXN-1007,2026-10-12,Travel,Auto rickshaw for banner pickup,800.0,True
+TXN-1008,2026-10-14,Events,Guest speaker refreshment kit,950.0,False
+TXN-1009,2026-10-16,Supplies,Printer paper reams,150.0,False
+TXN-1010,2026-10-18,Travel,Train tickets for workshop team,1450.0,False
+TXN-1011,2026-10-20,Events,Stage decoration ribbons,500.0,False
+TXN-1012,2026-10-22,Supplies,Whiteboard markers and duster,250.0,False
+TXN-1013,2026-10-25,Travel,Local cab for equipment drop-off,350.0,False
